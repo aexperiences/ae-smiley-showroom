@@ -1,7 +1,7 @@
 /* Studio phone showroom (Oct 12 2026, Anthony: "I don't want that message in the apps... one message outside the phones for all"). When this system is shown inside another page, the LIVE SHOWROOM ribbon does not draw; the Studio says it once, under the phones. Opened on its own, nothing changes. */
 (function(){try{if(window.self!==window.top){var s=document.createElement("style");s.textContent=".ribbon{display:none!important}";(document.head||document.documentElement).appendChild(s);}}catch(e){}})();
 /* =============================================================================
-   Smiley OS — the operating system for an independent dental practice.
+   Smiley OS — the accelerated office system for an independent dental practice.
    Accelerated Experiences LLC · Post Falls, Idaho.
 
    WHY THIS IS NOT A CLONE OF THE OTHER VERTICALS
@@ -164,7 +164,7 @@
      UGLY rows on purpose: an expired x-ray certificate, an overdue spore test,
      a denied claim, unscheduled treatment sitting in the drawer, and a patient
      who has already used their annual maximum. A screen that opens with nothing
-     wrong is a slideshow, not an operating system. */
+     wrong is a slideshow, not an accelerated office system. */
   function onDate(days){ return iso(addDays(TODAY,days)); }
   function monthsOut(m){ return iso(addMonths(TODAY,m)); }
 
@@ -1175,11 +1175,11 @@
   function ribbon(){
     if(!isSample()) return null;
     return el('<div class="ribbon"><span class="live">LIVE SHOWROOM</span>'+
-      ' this is the real operating system, not a slideshow. Type anywhere; it saves in your browser. '+
+      ' this is the real accelerated office system, not a slideshow. Type anywhere; it saves in your browser. '+
       'The practice, team and patients below are a realistic sample book. '+
       '<button class="linkbtn" id="goLiveBtn">Start with a clean slate</button></div>');
   }
-  function footer(){ return el('<div class="ae-credit"><a href="https://www.aexperiences.com/" class="ae-triad" aria-label="AOS — Accelerated Experiences LLC"><img src="/marks/aos-badge.png" alt="AOS — Accelerated Operating Systems" style="height:30px;width:auto;vertical-align:middle"></a><br>Smiley OS is a '+
+  function footer(){ return el('<div class="ae-credit"><a href="https://www.aexperiences.com/" class="ae-triad" aria-label="AOS — Accelerated Experiences LLC"><img src="/marks/aos-badge.png" alt="AOS — Accelerated Office Systems" style="height:30px;width:auto;vertical-align:middle"></a><br>Smiley OS is a '+
     'white-label product — your practice name and colors replace ours.</div>'); }
   function toast(m){ var w=document.getElementById("toast-wrap"); if(!w) return;
     var t=el('<div class="toast">'+esc(m)+'</div>'); w.appendChild(t);
